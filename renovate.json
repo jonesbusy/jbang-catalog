@@ -16,7 +16,7 @@
         "https://repo\\.maven\\.apache\\.org/maven2/io/github/jonesbusy/(?<artifact>[A-Za-z0-9._-]+)/(?<currentValue>[0-9][A-Za-z0-9._+-]*)/[^/\" ]+-runner\\.jar"
       ],
       "datasourceTemplate": "maven",
-      "depNameTemplate": "io.github.jonesbusy.{{{artifact}}}"
+      "depNameTemplate": "io.github.jonesbusy:{{{artifact}}}"
     }
   ],
   "packageRules": [
@@ -25,7 +25,7 @@
         "maven"
       ],
       "matchPackageNames": [
-        "io.github.jonesbusy/**"
+        "io.github.jonesbusy:**"
       ],
       "enabled": true
     }
