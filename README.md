@@ -7,6 +7,7 @@ A personal [JBang](https://www.jbang.dev/) catalog maintained by [@jonesbusy](ht
 | Alias | Description | Requirements |
 | --- | --- | --- |
 | `oras-java-mcp` | Read-only stdio MCP server for inspecting OCI registries | Java 21+ |
+| `orasj` | Experimental Java ORAS CLI ([oras-java-cli](https://github.com/jonesbusy/oras-java-cli)) for OCI registries | Java 25+ |
 
 ## Run an alias
 
@@ -15,6 +16,20 @@ jbang --quiet oras-java-mcp@jonesbusy/jbang-catalog
 ```
 
 The alias runs the prebuilt Quarkus runner JAR through JBang. Start it as a subprocess when configuring an MCP client.
+
+Run the `orasj` CLI the same way, passing its commands and options after the alias:
+
+```bash
+jbang orasj@jonesbusy/jbang-catalog --help
+jbang orasj@jonesbusy/jbang-catalog pull --output ./download localhost:5000/example:v1
+```
+
+The `orasj` alias runs the JAR attached to the [oras-java-cli GitHub release](https://github.com/jonesbusy/oras-java-cli/releases). To install it as a command on your `PATH`:
+
+```bash
+jbang app install orasj@jonesbusy/jbang-catalog
+orasj --version
+```
 
 ## MCP client configuration
 
@@ -50,4 +65,4 @@ Aliases are declared in [`jbang-catalog.json`](jbang-catalog.json). JBang resolv
 ## Prerequisites
 
 - [JBang](https://www.jbang.dev/download/) installed and available on `PATH`
-- Java 21 or newer
+- Java 21 or newer (`oras-java-mcp`) or Java 25 or newer (`orasj`); JBang downloads a matching JDK when none is installed

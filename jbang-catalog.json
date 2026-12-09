@@ -5,6 +5,11 @@
       "script-ref": "https://repo.maven.apache.org/maven2/io/github/jonesbusy/oras-java-mcp/0.0.1/oras-java-mcp-0.0.1-runner.jar",
       "description": "ORAS Java MCP: read-only stdio MCP server for OCI registries (use with --quiet)",
       "java": "21+"
+    },
+    "orasj": {
+      "script-ref": "https://github.com/jonesbusy/oras-java-cli/releases/download/0.0.3/orasj-0.0.3.jar",
+      "description": "orasj: experimental Java ORAS CLI for OCI registries",
+      "java": "25+"
     }
   }
 }
