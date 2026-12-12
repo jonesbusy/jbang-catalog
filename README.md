@@ -7,6 +7,7 @@ A personal [JBang](https://www.jbang.dev/) catalog maintained by [@jonesbusy](ht
 | Alias | Description | Requirements |
 | --- | --- | --- |
 | `oras-java-mcp` | Read-only stdio MCP server for inspecting OCI registries | Java 21+ |
+| `lets-go-fitness-mcp` | Unofficial read-only stdio MCP server for the [Lets Go Fitness](https://www.letsgofitness.ch) class schedule ([lets-go-fitness-mcp](https://github.com/jonesbusy/lets-go-fitness-mcp)) | Java 21+ |
 | `orasj` | Experimental Java ORAS CLI ([oras-java-cli](https://github.com/jonesbusy/oras-java-cli)) for OCI registries | Java 25+ |
 
 ## Run an alias
@@ -29,6 +30,12 @@ The `orasj` alias runs the JAR attached to the [oras-java-cli GitHub release](ht
 ```bash
 jbang app install orasj@jonesbusy/jbang-catalog
 orasj --version
+```
+
+Run the Lets Go Fitness MCP the same way. The alias runs the runner JAR attached to the [lets-go-fitness-mcp GitHub release](https://github.com/jonesbusy/lets-go-fitness-mcp/releases). It is not affiliated with Lets Go Fitness:
+
+```bash
+jbang --quiet lets-go-fitness-mcp@jonesbusy/jbang-catalog
 ```
 
 ## MCP client configuration

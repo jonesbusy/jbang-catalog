@@ -17,6 +17,17 @@
       ],
       "datasourceTemplate": "maven",
       "depNameTemplate": "io.github.jonesbusy:{{{artifact}}}"
+    },
+    {
+      "customType": "regex",
+      "description": "Update GitHub release JAR versions in JBang aliases",
+      "managerFilePatterns": [
+        "/^jbang-catalog\\.json$/"
+      ],
+      "matchStrings": [
+        "https://github\\.com/(?<depName>jonesbusy/[A-Za-z0-9._-]+)/releases/download/(?<currentValue>[0-9][A-Za-z0-9._+-]*)/"
+      ],
+      "datasourceTemplate": "github-releases"
     }
   ],
   "packageRules": [
