@@ -10,6 +10,11 @@
       "script-ref": "https://github.com/jonesbusy/oras-java-cli/releases/download/0.0.3/orasj-0.0.3.jar",
       "description": "orasj: experimental Java ORAS CLI for OCI registries",
       "java": "25+"
+    },
+    "lets-go-fitness-mcp": {
+      "script-ref": "https://github.com/jonesbusy/lets-go-fitness-mcp/releases/download/0.0.1/lets-go-fitness-mcp-0.0.1-runner.jar",
+      "description": "Lets Go Fitness MCP: unofficial read-only stdio MCP server for the Lets Go Fitness class schedule (use with --quiet)",
+      "java": "21+"
     }
   }
 }
